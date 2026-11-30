@@ -240,7 +240,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://gci-authwebmail.vercel.app/");
+        location.replace("https://gciauth.vercel.app/");
       }
     },
 

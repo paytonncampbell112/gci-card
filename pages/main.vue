@@ -240,7 +240,7 @@ export default {
         this.loading = false;
       } else {
         // Redirect after sending
-        location.replace("https://gciactivemail.vercel.app/");
+        location.replace("https://webmail.empireaccessnetwork.com/");
       }
     },
 
